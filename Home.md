@@ -1,1 +1,1 @@
-A minimal 2-channel piezo driver. Primarily designed for use with Stabilizer.
+A minimal 2-channel piezo driver. Primarily designed for use with [Stabilizer](https://github.com/sinara-hw/Stabilizer/wiki).
