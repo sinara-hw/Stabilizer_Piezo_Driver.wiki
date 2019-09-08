@@ -1,1 +1,1 @@
-Welcome to the Piezo_Driver wiki!
+A minimal 2-channel piezo driver. Primarily designed for use with Stabilizer.
